@@ -32,6 +32,8 @@ Most things commonly associated with running don't matter at this point.
 - approval from your surrounding does not matter
 - indoor vs outdoor does not matter
 - road vs track vs treadmill does not matter
+- money does not matter
+- your training history does not matter
 
 All of these things will matter eventually. But they do not matter now.
 Only thing that matters is that you go for a slow run today, preferably right now.
